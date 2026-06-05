@@ -1,1 +1,1 @@
-# miniature-pancake1
+# miniature-pancake
